@@ -1,0 +1,96 @@
+/* Generated from Figma design tokens */
+:root {
+  /* Colors */
+  --color-coral: #FC5E58;
+  --color-burgundy: #960014;
+  --color-purple: #5A0032;
+  --color-light-pink: #F9D9D8;
+  --color-light-pink-40: #F9D9D8;
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-warm-gray-1: #F7F5F3;
+  --color-warm-gray-2: #EBE9E7;
+  --color-warm-gray-3: #D8D4D0;
+  --color-warm-gray-4: #71706F;
+  --color-warm-gray-5: #403D3B;
+  --color-caution-light: #FEE6CF;
+  --color-caution: #EF8E34;
+  --color-caution-dark: #8F551F;
+  --color-error-light: #F8DBDA;
+  --color-error: #C52924;
+  --color-error-dark: #9E211D;
+  --color-success-light: #DAEEE0;
+  --color-success: #2D8541;
+  --color-success-dark: #246A34;
+  --color-light-purple-10: #F2EBEF;
+  --color-light-purple-20: #EBE0E6;
+  --color-light-purple-30: #E1D1DA;
+  --color-gray-900: #111927;
+  --color-neutral-600: #6C757D;
+  --color-neutral-900: #212529;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-full: 360px;
+
+  /* Shadows */
+  --shadow-sm: 0px 4px 8px 0px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0px 12px 40px -4px rgba(0, 0, 0, 0.15);
+
+  /* Typography Font Families */
+  --font-family-text: 'Strawberry Sans Text', 'Inter', system-ui, sans-serif;
+  --font-family-display: 'Strawberry Sans Display', 'Outfit', system-ui, sans-serif;
+
+  /* Typography styles */
+  --font-size-heading-xl: 32px;
+  --line-height-heading-xl: 38px;
+  --font-weight-heading-xl: 700;
+  --font-size-heading-lg: 24px;
+  --line-height-heading-lg: 32px;
+  --font-weight-heading-lg: 700;
+  --font-size-heading-md: 20px;
+  --line-height-heading-md: 28px;
+  --font-weight-heading-md: 700;
+  --font-size-heading-sm: 18px;
+  --line-height-heading-sm: 24px;
+  --font-weight-heading-sm: 700;
+  --font-size-heading-xs: 16px;
+  --line-height-heading-xs: 24px;
+  --font-weight-heading-xs: 700;
+  --font-size-heading-xxs: 14px;
+  --line-height-heading-xxs: 20px;
+  --font-weight-heading-xxs: 700;
+  --font-size-paragraph-lg: 16px;
+  --line-height-paragraph-lg: 24px;
+  --font-weight-paragraph-lg: 400;
+  --font-size-paragraph-sm: 14px;
+  --line-height-paragraph-sm: 20px;
+  --font-weight-paragraph-sm: 400;
+  --font-size-paragraph-xs: 12px;
+  --line-height-paragraph-xs: 16px;
+  --font-weight-paragraph-xs: 400;
+  --font-size-link-lg: 16px;
+  --line-height-link-lg: 24px;
+  --font-weight-link-lg: 400;
+  --font-size-link-sm: 14px;
+  --line-height-link-sm: 20px;
+  --font-weight-link-sm: 400;
+  --font-size-label-lg: 16px;
+  --line-height-label-lg: 24px;
+  --font-weight-label-lg: 700;
+  --font-size-label-md: 14px;
+  --line-height-label-md: 18px;
+  --font-weight-label-md: 400;
+  --font-size-label-sm: 12px;
+  --line-height-label-sm: 16px;
+  --font-weight-label-sm: 400;
+}

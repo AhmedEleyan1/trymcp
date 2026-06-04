@@ -1,0 +1,560 @@
+{
+  "StrawberryLogo": {
+    "figmaName": "Strawberry logo",
+    "figmaKey": "2e67d8b71235a1f0d3fbde03c666f441572d0234",
+    "props": {
+      "Type": "type",
+      "Color": "color"
+    }
+  },
+  "Status": {
+    "figmaName": "_status",
+    "figmaKey": "fd58638e8526bd4d70cf4bfa88dc6cd334e8d62a",
+    "props": {
+      "Property 1": "property1"
+    }
+  },
+  "CardHeading": {
+    "figmaName": "card heading",
+    "figmaKey": "62311d193bef1cb4a08dae085bf58ef2ee704f4e",
+    "props": {
+      "Background": "background",
+      "Size": "size"
+    }
+  },
+  "CardHeadingButton": {
+    "figmaName": "card heading button",
+    "figmaKey": "bf81bcef55ce6598fecefb8750ee952225bb2e45",
+    "props": {
+      "State": "state",
+      "Size": "size"
+    }
+  },
+  "CardListItem": {
+    "figmaName": "card list item",
+    "figmaKey": "a7ee8c2f6b4b17c3b2564f4286442e4fd752b0b2",
+    "props": {
+      "State": "state"
+    }
+  },
+  "BookingListItem": {
+    "figmaName": "booking list item",
+    "figmaKey": "d0a23d2c01240961836919a022189fd66a416d9e",
+    "props": {
+      "Type": "type"
+    }
+  },
+  "ListItemTitle": {
+    "figmaName": "list item title",
+    "figmaKey": "dfd52c49dfa34e46163b83a9e9b2a501e1f9b038",
+    "props": {
+      "Type": "type"
+    }
+  },
+  "Buttons": {
+    "figmaName": "Buttons",
+    "figmaKey": "20e403be798f7a9d7300a0d6184e71655b4c02c0",
+    "props": {
+      "Type": "type",
+      "Size": "size",
+      "State": "state"
+    }
+  },
+  "TopCard": {
+    "figmaName": "top card",
+    "figmaKey": "797377cb34f24970d7bb39dc3fecad72d349e062",
+    "props": {
+      "type": "type",
+      "state": "state"
+    }
+  },
+  "TopCardExtra": {
+    "figmaName": "top card extra",
+    "figmaKey": "14a4c7e8a57b7b6d25e473ed1abab4a795c3600b",
+    "props": {
+      "state": "state"
+    }
+  },
+  "LeftNav": {
+    "figmaName": "left nav",
+    "figmaKey": "e006f8580bff20abf5bd82cf0c674d9ec70436e6",
+    "props": {
+      "State": "state"
+    }
+  },
+  "MenuTab": {
+    "figmaName": "menu tab",
+    "figmaKey": "62bc2e6d62a505f8aa9f40c4f7ca39f031150c2e",
+    "props": {
+      "state": "state"
+    }
+  },
+  "MenuIcons": {
+    "figmaName": "menu icons",
+    "figmaKey": "5377d7c8de9e631a0d3c6fdcb6b84eb2225ca39f",
+    "props": {
+      "icon": "icon",
+      "color": "color"
+    }
+  },
+  "HotelName": {
+    "figmaName": "hotel name",
+    "figmaKey": "4873c2b3b57f743b9c0c172adfb7458de8f06011",
+    "props": {
+      "Dropdown": "dropdown",
+      "State": "state"
+    }
+  },
+  "Logo": {
+    "figmaName": "logo",
+    "figmaKey": "b4f85a79c258cbee0aebd4015a4954ccb380a1d1",
+    "props": {
+      "State": "state"
+    }
+  },
+  "SearchField": {
+    "figmaName": "search field",
+    "figmaKey": "0f9d35911f2f15ba40268c3fa8f712a2e64e3219",
+    "props": {
+      "State": "state"
+    }
+  },
+  "TopMenuBtn": {
+    "figmaName": "top menu btn",
+    "figmaKey": "4a59ae97c2a06e772e853cad53042cf094326bc6",
+    "props": {
+      "Type": "type",
+      "State": "state"
+    }
+  },
+  "SearchModal": {
+    "figmaName": "search modal",
+    "figmaKey": "e57f4519454a684436d3c775f35ee2765da772e0",
+    "props": {
+      "State": "state"
+    }
+  },
+  "Close": {
+    "figmaName": "close",
+    "figmaKey": "90a06b7dd8a64962282c8d63105ea548752a448d",
+    "props": {
+      "State": "state"
+    }
+  },
+  "ResultTabItems": {
+    "figmaName": "result tab items",
+    "figmaKey": "ea283b8dee152838685d58c7040dae6e88b07019",
+    "props": {
+      "State": "state"
+    }
+  },
+  "Badge": {
+    "figmaName": "Badge",
+    "figmaKey": "f47330afdaedc78814315c55a84dc38594dad621",
+    "props": {
+      "Size": "size"
+    }
+  },
+  "ResultListItem": {
+    "figmaName": "result list item",
+    "figmaKey": "8622a4cd972f452e81af5cb72d5b5cfd3c0ed236",
+    "props": {
+      "State": "state"
+    }
+  },
+  "RecentListItem": {
+    "figmaName": "recent list item",
+    "figmaKey": "74a70e7d350bb90f17cb390feefe81d2f2d70a89",
+    "props": {
+      "State": "state"
+    }
+  },
+  "Dropdown": {
+    "figmaName": "Dropdown",
+    "figmaKey": "ac7cacf4ab4a5555765993abb77021f91057a48d",
+    "props": {
+      "State": "state",
+      "Size": "size",
+      "Style": "style"
+    }
+  },
+  "Inputfield": {
+    "figmaName": "Inputfield",
+    "figmaKey": "68ea748184b10662f70e64e7212870fadd75dce3",
+    "props": {
+      "Type": "type",
+      "Size": "size"
+    }
+  },
+  "HotelListItem": {
+    "figmaName": "hotel list item",
+    "figmaKey": "36304af4481f4e8d6b91c0136d36707750f55e5e",
+    "props": {
+      "State": "state"
+    }
+  },
+  "NotificationDropdown": {
+    "figmaName": "notification dropdown",
+    "figmaKey": "bdd242fa3a4e6e9487a050166be01f81b86390c1",
+    "props": {
+      "state": "state"
+    }
+  },
+  "Modal": {
+    "figmaName": "modal",
+    "figmaKey": "28abafeff5eecb45bfc6ffd2049bf366742ef6b9",
+    "props": {
+      "Type": "type"
+    }
+  },
+  "BackButton": {
+    "figmaName": "back button",
+    "figmaKey": "eee443bcc2bf893c544efa68683aea0c93a7da6d",
+    "props": {
+      "state": "state"
+    }
+  },
+  "ModalContent": {
+    "figmaName": "modal content",
+    "figmaKey": "43f2a4117311dd39dc866767f475b66ce8428b75",
+    "props": {
+      "Type": "type"
+    }
+  },
+  "Calendar": {
+    "figmaName": "calendar",
+    "figmaKey": "4a7f27315eda5c181e978566458d28f1dfec669e",
+    "props": {
+      "Type": "type"
+    }
+  },
+  "NumberButton": {
+    "figmaName": "number button",
+    "figmaKey": "715dd62971e964a9764b3110109933edfbed8b53",
+    "props": {
+      "State": "state",
+      "Hover": "hover",
+      "Outline": "outline"
+    }
+  },
+  "DashboardCardContent": {
+    "figmaName": "dashboard card content",
+    "figmaKey": "3e2dde501175ccea32499d7809feb75b38b70ae8",
+    "props": {
+      "type": "type"
+    }
+  },
+  "TableHeaderCell": {
+    "figmaName": "table header cell",
+    "figmaKey": "e11c940f536e98ea024595abf76037e78b235184",
+    "props": {
+      "Type": "type",
+      "State": "state"
+    }
+  },
+  "TableHeader": {
+    "figmaName": "Table header",
+    "figmaKey": "4bdf8d0a75be17de3e2b583c61bf212e9388c148",
+    "props": {
+      "Help icon": "helpIcon",
+      "Arrow": "arrow",
+      "State": "state"
+    }
+  },
+  "TableCell": {
+    "figmaName": "table cell",
+    "figmaKey": "3ddab8566757e4c4a78353f3890ce72b60969aa1",
+    "props": {
+      "Type": "type",
+      "Size": "size"
+    }
+  },
+  "TabButton": {
+    "figmaName": "tab button",
+    "figmaKey": "f67a4525615b9a9675143f41b35017388efa9c4a",
+    "props": {
+      "state": "state",
+      "hover": "hover"
+    }
+  },
+  "BookingContent": {
+    "figmaName": "booking content",
+    "figmaKey": "42fc06ab8460e93ff40742bffa7aaff05e4ba261",
+    "props": {
+      "Type": "type"
+    }
+  },
+  "TooltipBtn": {
+    "figmaName": "tooltip btn",
+    "figmaKey": "3efcbd4c35f4d6235e49e759c0bfb79d6828270d",
+    "props": {
+      "State": "state"
+    }
+  },
+  "DetailsCard": {
+    "figmaName": "details card",
+    "figmaKey": "99436c341ae7204318c76775dc94e3e6fee26cb5",
+    "props": {
+      "State": "state",
+      "Active": "active"
+    }
+  },
+  "Tooltip": {
+    "figmaName": "Tooltip",
+    "figmaKey": "b3d790e19b44159b6bf2950e0a34a288332ee73b",
+    "props": {
+      "Position": "position"
+    }
+  },
+  "TypeIndicator": {
+    "figmaName": "type indicator",
+    "figmaKey": "397c655caa6510be5b72a0550a7fae5edd5f9cb8",
+    "props": {
+      "Property 1": "property1"
+    }
+  },
+  "Small": {
+    "figmaName": "Small",
+    "figmaKey": "9006f28ef0142085372ad41f50f8a39558a59f02",
+    "props": {
+      "Type": "type",
+      "CTA": "cta"
+    }
+  },
+  "DateDefault": {
+    "figmaName": "date default",
+    "figmaKey": "8e14b50dfcdc6676aa0775c443d87c90a155be80",
+    "props": {
+      "Type": "type",
+      "State": "state"
+    }
+  },
+  "Full": {
+    "figmaName": "Full",
+    "figmaKey": "5532e39725a52112cb360fe56e5f8881b140af4e",
+    "props": {
+      "Type": "type"
+    }
+  },
+  "LoadingIcon": {
+    "figmaName": "loading icon",
+    "figmaKey": "a65a9846ccf8c437c9d094a15e7c7a6030a8c987",
+    "props": {
+      "state": "state"
+    }
+  },
+  "List": {
+    "figmaName": "list",
+    "figmaKey": "292ce5a2cc614cbc8ac9c132ca5cc206935b2e30",
+    "props": {
+      "State": "state"
+    }
+  },
+  "ListItem": {
+    "figmaName": "list item",
+    "figmaKey": "8b18b4dfc51292ab2e969f0294e9328c7a3cb6da",
+    "props": {
+      "State": "state",
+      "Size": "size"
+    }
+  },
+  "Checkbox": {
+    "figmaName": "Checkbox",
+    "figmaKey": "84a92aeb40fd89854230efb77106b295b3f42b02",
+    "props": {
+      "State": "state",
+      "Size": "size"
+    }
+  },
+  "LoadLinkButton": {
+    "figmaName": "Load Link button",
+    "figmaKey": "3fa9f30da0b6aa988f7e1aae957c40ac85fc8e27",
+    "props": {
+      "State": "state"
+    }
+  },
+  "TeaserCard": {
+    "figmaName": "teaser card",
+    "figmaKey": "72f83a1639ed1b68cabfde150d4d11f802f7590d",
+    "props": {
+      "State": "state"
+    }
+  },
+  "Weekday": {
+    "figmaName": "Weekday",
+    "figmaKey": "83b203e185515400bbd2316ee53ea366fe976c64",
+    "props": {
+      "State": "state"
+    }
+  },
+  "RatesCard": {
+    "figmaName": "rates card",
+    "figmaKey": "a6b12bbfd6323d0292a242b33edfde5b0322aca0",
+    "props": {
+      "Type": "type"
+    }
+  },
+  "UserPermissionInfo": {
+    "figmaName": "user permission info",
+    "figmaKey": "abbab24d99d56492cd6517db81b7ef250d04763f",
+    "props": {
+      "Property 1": "property1"
+    }
+  },
+  "RichButton": {
+    "figmaName": "rich button",
+    "figmaKey": "a6691da79a90d3e47b60bcdcfaa350e61c6d6af9",
+    "props": {
+      "State": "state"
+    }
+  },
+  "Textfield": {
+    "figmaName": "Textfield",
+    "figmaKey": "318b6f22593992c376a5798878f1944497429adf",
+    "props": {
+      "Style": "style",
+      "State": "state"
+    }
+  },
+  "RadioButton": {
+    "figmaName": "Radio button",
+    "figmaKey": "78fde81738dbaa7a7541ea584b96b16aefabd903",
+    "props": {
+      "State": "state",
+      "Size": "size"
+    }
+  },
+  "SearchCompanyAndFill": {
+    "figmaName": "search company and fill",
+    "figmaKey": "bd1ad69215f29acd2ac2ad9e6aa5b7cf58441d85",
+    "props": {
+      "Property 1": "property1"
+    }
+  },
+  "Chargers": {
+    "figmaName": "Chargers",
+    "figmaKey": "c7b2dc21e2dad9e982aded947a693d9f870535f6",
+    "props": {
+      "Property 1": "property1"
+    }
+  },
+  "LoadButtonCircle": {
+    "figmaName": "Load Button circle",
+    "figmaKey": "07ad0ca42ef7ec689d314586791165fe262c12fd",
+    "props": {
+      "State": "state"
+    }
+  },
+  "SystemIcons": {
+    "figmaName": "System icons",
+    "figmaKey": "dab5d8408b012254c0d5983d47ed991d8c8a3a10",
+    "props": {
+      "Icon": "icon"
+    }
+  },
+  "Toggle": {
+    "figmaName": "Toggle",
+    "figmaKey": "b19ebe68611ee8d2bbae81b9217d68ba759d1a6c",
+    "props": {
+      "State On/Off": "stateOnOff"
+    }
+  },
+  "AddCompanyListComponents": {
+    "figmaName": "Add company list components",
+    "figmaKey": "8c4778433afe157ba1c14764e422b3e0f2abb61e",
+    "props": {
+      "State": "state",
+      "Size": "size"
+    }
+  },
+  "AddNewCompanyListComponents": {
+    "figmaName": "Add new company List components",
+    "figmaKey": "9c48ea56bb8ebb32253b02892fecbece249ce70a",
+    "props": {
+      "State": "state"
+    }
+  },
+  "WebTabs": {
+    "figmaName": "_Web tabs",
+    "figmaKey": "6c0b326f94d9b140fdb88445adf49f321d1b63ab",
+    "props": {
+      "Active": "active",
+      "State": "state"
+    }
+  },
+  "CategoryOpeningHour": {
+    "figmaName": "Category - opening hour",
+    "figmaKey": "ea80c79580b894cc41c34132145549a1a4420730",
+    "props": {
+      "Property 1": "property1"
+    }
+  },
+  "Day": {
+    "figmaName": "Day",
+    "figmaKey": "8ad158bd8e8e38c7d7faf367305582065da04e91",
+    "props": {
+      "Property 1": "property1"
+    }
+  },
+  "Exception": {
+    "figmaName": "exception",
+    "figmaKey": "952d01aa712063a0a7f968fae25cec5eb07e7b70",
+    "props": {
+      "Property 1": "property1"
+    }
+  },
+  "TypedContent": {
+    "figmaName": "Typed Content",
+    "figmaKey": "436ab74d48f0fd25b0b8732c7031046af496c9d3",
+    "props": {
+      "state": "state"
+    }
+  },
+  "Tab": {
+    "figmaName": "_Tab",
+    "figmaKey": "7c742ef242107684edd1fea3d05d842f35f79285",
+    "props": {
+      "Guideline": "guideline",
+      "Active": "active",
+      "Line": "line",
+      "Icon": "icon",
+      "Text": "text"
+    }
+  },
+  "Iconplaceholder": {
+    "figmaName": "_IconPlaceholder",
+    "figmaKey": "76ffc3cd5c154ad65be15bb2f75b0aabe470371e",
+    "props": {
+      "Size": "size"
+    }
+  },
+  "RangePercentage": {
+    "figmaName": "Range Percentage",
+    "figmaKey": "4fb0d94011d88b8d08f99f02ea63ba179c4f8918",
+    "props": {
+      "Value": "value"
+    }
+  },
+  "Breadcrumb": {
+    "figmaName": "breadcrumb",
+    "figmaKey": "686dce8fa14f36101587076ed01cd56f84edc4a6",
+    "props": {
+      "Levels": "levels"
+    }
+  },
+  "BreadcrumbBtn": {
+    "figmaName": "breadcrumb btn",
+    "figmaKey": "3ba25bb20d80c695dc7e8e48373aaa9956a1ecb0",
+    "props": {
+      "Type": "type",
+      "State": "state"
+    }
+  },
+  "SkeletonBadge": {
+    "figmaName": "skeleton badge",
+    "figmaKey": "83be5c129644092b3355aa64ff002cbaae96519e",
+    "props": {
+      "State": "state"
+    }
+  }
+}
